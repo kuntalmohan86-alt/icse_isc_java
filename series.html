@@ -1,0 +1,485 @@
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 1</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=</strong></td>
+<td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td align="center"><strong>1</strong></td>
+<td rowspan="2"><strong>+ .... n terms</strong></td>
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>4</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>8</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>16</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Series1<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   double  s=0.0;<br />
+   int  i;<br />
+   for  (i=1; i&lt;=n; i++)<br />
+   s=s+1.0/Math.pow(2,  i);<br />
+   System.out.println(s);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 2</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>S  = 1 &ndash; a + a<sup>2</sup> &ndash; a<sup>3</sup> .......... a<sup>10</sup></strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Series1<br />
+    {<br />
+   public  static void main(int a)<br />
+   {<br />
+   double  s=0.0;<br />
+   int  i;<br />
+    for (i=0;  i&lt;=10; i++)<br />
+    {<br />
+   if(i%2 = = 0)<br />
+   s=s+Math.pow(a, i);<br />
+   else<br />
+   s=s &ndash; Math.pow(a, i);<br />
+    }<br />
+    System.out.println(s);<br />
+    }<br />
+   }<br />
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 3</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=a&ndash;</strong></td>
+<td><strong>a</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>a</strong></td>
+<td rowspan="2"><strong>&ndash;</strong></td>
+<td><strong>a</strong></td>
+<td rowspan="2"><strong>....&ndash;</strong></td>
+<td align="center"><strong>a</strong></td>
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>3</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>4</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>20</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class  Series3<br />
+    {<br />
+   public static void main(int a)<br />
+   {<br />
+   double s=0.0;<br />
+   int i;<br />
+   for (i=1; i&lt;=20;  i++)<br />
+    {<br />
+   if(i%2 = = 0)<br />
+   s=s &ndash; a/i;<br />
+   else<br />
+   s=s + a/i;<br />
+    }<br />
+   System.out.println(s);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 4</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>S = 1 + (1*2) + (1*2*3) + ........ + (1*2*3*4* ..... *n)</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series4<br />
+    {<br />
+   public static void main(int n)<br />
+   {<br />
+   int i, p, s=0;<br />
+   for (i=1; i&lt;=n;  i++)<br />
+   {<br />
+   p=p*i;<br />
+   s=s+p; <br />
+   }<br />
+   System.out.println(s);<br />
+   }<br />
+   }<br />
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 5</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Display Fibonacci Series of first 10 numbers<br />
+          0, 1, 1, 2, 3, ........
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Fibonacci<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   int  a=0, b=1, s;<br />
+   System.out.print(a+&rdquo;,  &rdquo;+b);<br />
+   for  (int i=3; i&lt;=10; i+)<br />
+   { <br />
+   s=a+b;<br />
+   System.out.print(&ldquo;,  &rdquo;+s);<br />
+   a=b;<br />
+   b=s;<br />
+   }<br />
+   }<br />
+    }<br />
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 6</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>S = 1 + 4 + 9 + ............ + 400</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series6<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   int  i, s=0;<br />
+   for(i=1;  i&lt;=20; i++)<br />
+   s=s+(i*i);<br />
+   System.out.println(s);<br />
+   }<br />
+   }<br />
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 7</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=1+</strong></td>
+  <td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>1</strong></td>
+<td rowspan="2"><strong>.....+</strong></td>
+<td align="center"><strong>1</strong></td>
+
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>3</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>4</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>20</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series7<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   int  i, s=0;<br />
+   for(i=1;  i&lt;=20; i++)<br />
+   s=s+(1/i);<br />
+   System.out.println(s);<br />
+   }<br />
+   }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 8</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=</strong></td>
+  <td><strong>1</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>2</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>3</strong></td>
+<td rowspan="2"><strong>.....+</strong></td>
+<td align="center"><strong>19</strong></td>
+
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>3</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>4</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>20</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series8<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   int  i, s=0;<br />
+   for(i=1;  i&lt;=19; i++)<br />
+   s=s+(  i / (i+1));<br />
+   System.out.println(s);<br />
+   }<br />
+ }</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 9</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>S = 2 - 4 + 6 - 8 + ...... - 20</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series9<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   int  i, s=0, p=2;<br />
+   for(i=1;  i&lt;=10; i++)<br />
+   {<br />
+   if(i  % 2 = = 0 )<br />
+    {<br />
+   s  = s &ndash; p;<br />
+   p+=2;<br />
+   }<br />
+   else<br />
+   {<br />
+   s  = s + p;<br />
+   p+=2;<br />
+   }<br />
+    }<br />
+   System.out.println(s);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 10</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=a+</strong></td>
+  <td><strong>a<sup>2</sup></strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>a<sup>3</sup></strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>a<sup>4</sup></strong></td>
+<td rowspan="2"><strong>.....+</strong></td>
+<td align="center"><strong>a<sup>10</sup></strong></td>
+
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;2&nbsp;</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;3&nbsp;</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;4&nbsp;</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;20&nbsp;</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series10<br />
+    {<br />
+   public static void main(int a)<br />
+   {<br />
+   double s=0.0;<br />
+   for(int i = 1;  i&lt;=10; i++)<br />
+   s=s+((double)(Math.pow(a,i)  / i);<br />
+   System.out.println(s);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 11</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=1+</strong></td>
+  <td><strong>2<sup>2</sup></strong></td>
+  <td rowspan="2"><strong>+</strong></td>
+<td><strong>3<sup>3</sup></strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>4<sup>4</sup></strong></td>
+<td rowspan="2"><strong>.....+n terms</strong></td>
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>a&nbsp;</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>a<span style="font-size: 10px; vertical-align: +25%;">2</span></strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>a<span style="font-size: 10px; vertical-align: +25%;">3</span></strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series11<br />
+    {<br />
+   public static void main(int a,  int n)<br />
+   {<br />
+   double  s = 0.0;<br />
+   for(int  i = 1; i&lt;=n; i++)<br />
+   s  = s+((double)Math.pow(i,i) / &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(double)Math.pow(a,(i&ndash;1)));<br />
+   System.out.println(s);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+  <font color="#FF0000" size="+1"><b>Program 12</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=</strong></td>
+  <td><strong>1<sup>2</sup></strong></td>
+  <td rowspan="2"><strong>+</strong></td>
+<td><strong>3<sup>2</sup></strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>5<sup>2</sup></strong></td>
+<td rowspan="2"><strong>.....+n terms</strong></td>
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;a&nbsp;</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>a<span style="font-size: 10px; vertical-align: +25%;">2</span></strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>a<span style="font-size: 10px; vertical-align: +25%;">3</span></strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class  Series12<br />
+    {<br />
+   public static void main(int a,  int n)<br />
+   {<br />
+   double  s = 0.0, p = 1.0;<br />
+   for(int  i = 1; i&lt;=n; i++)<br />
+   {<br />
+   s  = s+((p*p) / (double)Math.pow(a,(i)));<br />
+    p+=2.0<br />
+   }<br />
+   System.out.println(s);<br />
+   }<br />
+   }
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 13</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>S=</strong></td>
+<td><strong>1!</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>3!</strong></td>
+<td rowspan="2"><strong>+</strong></td>
+<td><strong>5!</strong></td>
+<td rowspan="2"><strong>+......... </strong></td>
+<td align="center"><strong>19!</strong></td>
+</tr>
+<tr>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2!</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>4!</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>6!</strong></span></td>
+  <td style="text-align: center;"><span style="text-decoration: overline;"><strong>20!</strong></span></td>
+</tr>
+</table>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Series13<br />
+    {<br />
+    int fact(int n)<br />
+{<br />
+int i,f=1;<br />
+for(i=1; i&lt;=n; i++)<br />
+f=f*i;<br />
+return f;<br />
+}<br />
+public static void main()<br />
+{<br />
+Series13 ob = new Series13();<br />
+int num=1, den=2, i;<br />
+double s=0.0;<br />
+for(i=1; i&lt;=10; i++)<br />
+{<br />
+s = s + ((double)ob.fact(num) / (double)ob.fact(den));<br />
+num+=2;<br />
+den+=2;<br />
+}<br />
+System.out.println(s);<br />
+}<br />
+}</div>
+<div style="height:25px;"></div>

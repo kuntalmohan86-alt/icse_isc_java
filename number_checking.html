@@ -1,0 +1,941 @@
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 1</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to input a number. Check and display whether it is a Neon number or not.<br />
+<i>(A number is said to be Neon if sum of the digits of the square of the number is equal to the number itself.)</i><br />
+<i>Sample Input</i>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;9<br />
+<i>Sample Output</i>&nbsp;&nbsp;:&nbsp;&nbsp;9 x 9 = 81, 8 + 1 = 9
+
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Niven<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   p,  s=0,r;<br />
+   p=n*n;<br />
+   while(p&gt;0)<br />
+   {<br />
+   r  = n % 10;<br />
+   s  = s + r;<br />
+   p  = p / 10;<br />
+   }<br />
+   if(s  = = n)<br />
+   System.out.println(&ldquo;Neon  Number&rdquo;);<br />
+   else<br />
+    System.out.println(&ldquo;Not Neon Number&rdquo;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 2</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to input a number. Check and display whether it is a Prime number or not.<br />
+<i>(A number is said to be Prime if the number is only divisible by 1 and the number itself.)</i><br />
+<i>Sample Input</i>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;13<br />
+<i>Sample Output</i>&nbsp;&nbsp;:&nbsp;&nbsp;Prime number
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Prime_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   int  i, c=0;<br />
+   for(i=1;  i&lt;=n; i++)<br />
+   {<br />
+   if(n%i  = = 0)<br />
+   c++;<br />
+   }<br />
+   if(c  = = 2)<br />
+   System.out.println(&ldquo;Prime  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not Prime Number&rdquo;);<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 3</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is an Armstrong number or not.<br />
+<em>(A number is said to be Armstrong if the sum of the cubes of tis digits is equal to the original number.)</em><br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;153<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;153 is an Armstrong No., because, 1<sup>3</sup> + 5<sup>3</sup> + 3<sup>3</sup> = 153</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+ class Armstrong_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   int  num=n, s=0, r;<br />
+   while(n&gt;0) // OR, while(n!=0)<br />
+   {<br />
+   r  = n % 10; <br />
+   s  =s + (r*r*r);<br />
+   n  = n / 10;<br />
+   }<br />
+   if(s  = = num)<br />
+   System.out.println(&ldquo;Armstrong  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not Armstrong Number&rdquo;);<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 4</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is an Automorphic number or not.<br />
+<em>(A number is said to be Automorphic which is contained in the last digit(s) of its square.)</em><br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;25<br />
+<em>Solution</em>:&nbsp;&nbsp;The square of 25 is 625 and 25 is present as the last two digits.<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Automorphic Number</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Automorphic_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   int  p, flag=0;<br />
+   p  = n*n;<br />
+   while(n&gt;0)<br />
+   {<br />
+   if(n  % 10 != p % 10)<br />
+   {<br />
+   flag  = 1;<br />
+   break;<br />
+   }<br />
+   else<br />
+   {<br />
+   n  = n /10;<br />
+   p  = p / 10;<br />
+   }<br />
+   }<br />
+   if(flag  = = 0)<br />
+   System.out.println(&ldquo;Automorphic  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not Automorphic Number&rdquo;);<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 5</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    Write a program to enter two numbers and find the GCD / HCF and LCM of those numbers.</strong><br />
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>LCM=</strong></td>
+  <td><strong>Product of two numbers</strong></td>
+  </tr>
+<tr>
+    <td style="text-align: center;"><span style="text-decoration: overline;"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GCD/HCF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong></span></td>
+  </tr>
+</table>
+
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class GCD_LCM<br />
+    {<br />
+   public  static void main(int a, int b)<br />
+   {<br />
+   int  i, p, gcd, lcm;<br />
+   p  = a * b;<br />
+   for(i=1;  i&lt;p; i++)<br />
+   {<br />
+   if(a  % i = = 0 &amp;&amp; b % i = = 0)<br />
+   gcd  = i;<br />
+   }<br />
+   lcm  = p / gcd;<br />
+   System.out.println(&ldquo;GCD  or HCF =&rdquo;+gcd);<br />
+   System.out.println(&ldquo;LCM  =&rdquo;+lcm);<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 6</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+A prime number is said to be 'Twisted Prime', if the new number obtained after reversing the digits is also a prime number. Write a program to accept a number and check whether the number is 'Twisted Prime' or not.<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;167<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Twisted Prime, because reverse of 167 is 761, which is also Prime.</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class Twisted_Prime<br />
+    {<br />
+    int Prime(int n)<br />
+    {<br />
+    int i, c = 0;<br />
+    for(i=1; i&lt;=n; i++)<br />
+    {<br />
+     if(n % i == 0)<br />
+     c++;<br />
+    }<br />
+    return c;<br />
+    }<br />
+    public static void main()<br />
+    {<br />
+    Twisted_Prime ob=new Twisted_Prime ();<br />
+    Scanner sc=new Scanner(System.in);<br />
+    System.out.println(&quot;Enter a  number : -&quot;);<br />
+    int num=sc.nextInt();<br />
+    int rev = 0, r, res1=ob.Prime(num);<br />
+    while(num&gt;0)<br />
+    {<br />
+     r = num % 10;<br />
+     rev = rev * 10  + r;<br />
+    num  = num / 10;<br />
+    }<br />
+    int res2=ob.Prime(rev);<br />
+    if(res1 = = 2 &amp;&amp; res2 = = 2)<br />
+     System.out.println(&quot;Twisted  Prime&quot;);<br />
+    else<br />
+     System.out.println(&quot;Not  Twisted Prime&quot;);<br />
+    }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 7</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number in Binary form, convert and display the number in Decimal form.<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;1101<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;13</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class Bin_Dec<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+    Scanner sc=new Scanner(System.in);<br />
+    System.out.println(&quot;Enter a number in Binary form: &quot;);<br />
+    int bin=sc.nextInt();<br />
+    int r, pos=0;<br />
+    double dec=0.0;<br />
+    while(bin&gt;0)<br />
+   {<br />
+    r = bin % 10;<br />
+    dec = dec + (r*Math.pow(2, pos));<br />
+    pos++;<br />
+    bin = bin / 10;<br />
+   }<br />
+    System.out.println(dec);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 8</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number in Decimal form, convert and display the number in Binary form.<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;25<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;11001</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+ import java.util.*;<br />
+    class Dec_Bin<br />
+    {<br />
+ public  static void main()<br />
+   {<br />
+    Scanner sc=new Scanner(System.in);<br />
+    System.out.println(&quot;Enter a number in Decimal form: &quot;);<br />
+    int dec=sc.nextInt();<br />
+    String bin=&quot;&quot;;<br />
+    int r;<br />
+    while(dec&gt;0)<br />
+   {<br />
+    r = dec % 2;<br />
+    bin = r + bin;<br />
+   dec = dec / 2;<br />
+   }<br />
+    System.out.println(bin);<br />
+   }<br />
+   }
+</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 9</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Duck or not.<br />
+<em>(A number is said to be Duck if the digit zero is (0) present in it.)</em><br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;20463<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;It is a Duck number.<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;65874<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;It is not a Duck number.</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Duck_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+    boolean flag=false;<br />
+    int r;<br />
+    while(n&gt;0)<br />
+   {<br />
+    r = n % 10;<br />
+    if(r = = 0)<br />
+    {<br />
+    flag=true;<br />
+    break;<br />
+    }<br />
+    n = n / 10;<br />
+   }<br />
+   if(flag = = true)<br />
+    System.out.println(&quot;It is a Duck number.&quot;);<br />
+    else<br />
+    System.out.println(&quot;It is not a Duck number.&quot;);<br />
+   }<br />
+   }
+</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 10</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Petersen / Krishnamurthy number or not.<br />
+<em>(A number is said to be Petersen / Krishnamurthy if the sum of the factorial of digits is equal to the number itself.)</em><br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;145  -> 1! + 4! + 5! = 1 + 24 + 120 = 145<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Krishnamurthy Number</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class Krishnamurthy_Number<br />
+    {<br />
+   int  Fact(int n)<br />
+   {<br />
+    int f=1, i;<br />
+    for(i=1; i&lt;=n; i++)<br />
+    f = f * i;<br />
+    return f;<br />
+   }<br />
+   public  static void main()<br />
+   {<br />
+   Krishnamurthy_Number  ob=new Krishnamurthy_Number ();<br />
+    Scanner sc=new Scanner(System.in);<br />
+    System.out.println(&quot;Enter a number : &quot;);<br />
+    int n = sc.nextInt();<br />
+    int s = 0, num = n, r;<br />
+    while(n&gt;0)<br />
+   {<br />
+    r = n % 10;<br />
+    s = s + ob.Fact(r);<br />
+    n = n / 10;<br />
+   }<br />
+    if(num = = s)<br />
+    System.out.println(&quot;It is a Krishnamurthy Number&quot;);<br />
+    else<br />
+    System.out.println(&quot;It is not a Krishnamurthy Number&quot;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 11</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Buzz number or not.<br />
+<em>(A number is said to be Buzz number if it ends with 7 or is divisible by 7.)</em><br />
+Some Buzz numbers are - 63, 67, 70, 77, 84, 87, etc.....
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Buzz_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+    if(n % 10 == 7 || n % 7 == 0)<br />
+    System.out.println(&quot;It is a Buzz Number&quot;);<br />
+    else<br />
+    System.out.println(&quot;It is not a Buzz Number&quot;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 12</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Evil number or Odious number.<br />
+<em>(An Evil number is a non-negative number that has an even number of 1s in its binary expansion and Numbers that are not Evil are called Odious number.)</em><br />
+Some Evil numbers are: 3 -> Binary is 11, 23 -> Binary is 10111<br />
+Some Odious numbers are: 16 -> Binary is 10000, 7 -> Binary is 111
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Evil_Odious<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+    String bin=&quot;&quot;;<br />
+    int r, c=0;<br />
+    if(n&lt;=0)<br />
+    System.out.println(&quot;Invalid input! Take a positive number...&quot;);<br />
+    else<br />
+   {<br />
+    while(n&gt;0)<br />
+    {<br />
+    r = n % 2;<br />
+    bin = r + bin;<br />
+    n = n / 2;<br />
+    }<br />
+    for(int i=0; i&lt;bin.length(); i++)<br />
+    {<br />
+    if(bin.charAt(i) = ='1')<br />
+   c++;<br />
+    }<br />
+    if(c % 2 = = 0)<br />
+    System.out.println(&quot;Evil Number&quot;);<br />
+    else<br />
+    System.out.println(&quot;Odious Number&quot;);<br />
+   }<br />
+   }<br />
+   }</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 13</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Palindrome number or Not.<br />
+<em>(A number is said to be Palindrome number if the reverse of the number is equal to the number itself.)</em><br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;12321<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Palindrome Number</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Palindrome_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+    int r, s=0, num=n;<br />
+    while(n&gt;0)<br />
+   {<br />
+    r = n % 10;<br />
+    s = s * 10 + r;<br />
+    n = n / 10;<br />
+   }<br />
+    if(num == s)<br />
+    System.out.println(&quot;Palindrome Number.&quot;);<br />
+    else<br />
+    System.out.println(&quot;Not a Palindrome Number.&quot;);<br />
+   }<br />
+   }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 14</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Lucky number or Not.<br />
+<em>(A number is said to be Lucky if all digits of the number are different.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;983<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Lucky Number<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;9838<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Not a Lucky Number (8 appears twice)</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Lucky_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+    String num = Integer.toString(n);<br />
+    int len=num.length(), i, j;<br />
+    char ch1, ch2;<br />
+    boolean flag=false;<br />
+    for(i=0; i&lt;len; i++)<br />
+   {<br />
+    ch1=num.charAt(i);<br />
+    for(j=i+1; j&lt;len; j++)<br />
+    {<br />
+    ch2=num.charAt(j);<br />
+    if(ch1 == ch2)<br />
+   {<br />
+   flag=true;<br />
+   break;<br />
+    }<br />
+    }<br />
+   }<br />
+    if(flag == false)<br />
+    System.out.println(&quot;Lucky Number...&quot;);<br />
+    else<br />
+    System.out.println(&quot;Not a Lucky Number...&quot;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 15</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Bouncy number or Not.<br />
+<em>(Bouncy number is any positive integer and is greater than 100 which is neither increasing not decreasing according to its digit.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;22344<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Increasing and not Bouncy number<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;774410<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Decreasing and not Bouncy number<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;155349<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Bouncy number</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class Bouncy_Number<br />
+    {<br />
+   boolean  isIncreasing(int n)<br />
+   {<br />
+   String  s = Integer.pareseInt(n);<br />
+   char  ch; <br />
+   int  flag = 0;<br />
+   for(int  i=0; i&lt;s.length() &ndash; 1; i++)<br />
+   {<br />
+   ch  = s.charAt(i);<br />
+   if(ch  &gt; s.charAt(i+1)<br />
+   {<br />
+   flag  = 1;<br />
+   break;<br />
+   }<br />
+   }<br />
+   if(flag  = = 1)<br />
+   return  false;<br />
+   else <br />
+   return  true;<br />
+   }
+  <p> boolean  isDecreasing(int n)<br />
+   {<br />
+   String  s = Integer.pareseInt(n);<br />
+   char  ch; <br />
+   int  flag = 0;<br />
+   for(int  i=0; i&lt;s.length() &ndash; 1; i++)<br />
+   {<br />
+   ch  = s.charAt(i);<br />
+   if(ch  &lt; s.charAt(i+1)<br />
+   {<br />
+   flag  = 1;<br />
+   break;<br />
+   }<br />
+   }<br />
+   if(flag  = = 1)<br />
+   return  false;<br />
+   else <br />
+   return  true;<br />
+   }</p>
+	public  static void main()<br />
+   {<br />
+   Scanner  sc = new Scanner(System.in);<br />
+   Bouncy_Number  ob = new Bouncy_Number();<br />
+   System.out.println(&ldquo;Enter  any number : -&rdquo;);<br />
+   int  num = sc.nextInt();<br />
+   if(ob.  isIncreasing(num) = = true)<br />
+   System.out.println(&ldquo;Increasing  and not Bouncy number&rdquo;);<br />
+   else  if(ob. isDecreasing(num) = = true)<br />
+   System.out.println(&ldquo;Decreasing  and not Bouncy number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Bouncy  number&rdquo;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 16</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Ugly / Hamming number or Not.<br />
+<em>(Ugly numbers are positive number whose only prime factors are 2, 3 and 5.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;18<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Ugly Number (Prime factors are: 2, 3, 3)<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;235<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Not an Ugly Number (Prime factors are: 5, 47)</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Ugly_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   if(n  &lt;= 0)<br />
+   System.out.println(&ldquo;Wrong  Input! Enter any positive number....&rdquo;);<br />
+   else<br />
+   {<br />
+   boolean  flag = false;<br />
+   while(n  != 1)<br />
+   {<br />
+   if(n  % 2 = = 0)<br />
+   n  = n / 2;<br />
+   else  if(n % 3 = = 0)<br />
+   n  = n / 3;<br />
+    else  if(n % 5 = = 0)<br />
+   n  = n / 5;<br />
+   else<br />
+   {<br />
+   flag  = true;<br />
+   break;<br />
+   }<br />
+   }<br />
+   if(flag  = = true)<br />
+   System.out.println(&ldquo;Not  an Ugly Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Ugly  Number&rdquo;);<br />
+   }<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 17</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Kaprekar number or Not.<br />
+<em>(A Kaprekar number is a number whose square when divided into two parts and such that sum of parts is equal to the original number and none of the parts has value 0.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;45<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Kaprekar Number (452 = 2025 -> 20 + 25 = 45)<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;297<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Kaprekar Number (2972 = 88209 -> 88 + 209 = 297)<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;13<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Not a Kaprekar Number (132 = 169 -> 16 + 9 = 25 OR, 1 + 69 = 70</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Kaprekar_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   int  p = 0, digit = 0, sum = 0, sq, k;<br />
+   sq  = n * n;<br />
+   while(sq  &gt; 0)<br />
+   {<br />
+   digit  ++;<br />
+   sq  = sq / 10;<br />
+   }<br />
+   k  = (int)Math.pow(10, (digit / 2));<br />
+   while(p  &gt; 0)<br />
+   {<br />
+   sum  = sum + (p % k);<br />
+   p  = p / k;<br />
+   }<br />
+   if(sum  = = n)<br />
+   System.out.println(&ldquo;Kaprekar  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not  a Kaprekar Number&rdquo;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 18</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Happy number or Not.<br />
+<em>(A number is said to be Happy if it leads to 1 after a sequence of steps where in each step number is replaced by sym of squares of its digit that is if we start with Happy Number and keep replacing it with digits square sum, we reach 1.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;19<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Happy Number <br />
+<em>Explanation</em>:&nbsp;&nbsp;12+92 = 82 -> 82+22 = 68 -> 62+82 = 100 -> 12+02+02 = 1, As we reached to 1, 19 is a Happy Number</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  imnport java.util.*;<br />
+    class Happy_Number<br />
+    {<br />
+   int  numSquareSum (int n)<br />
+   {<br />
+   int  squareSum = 0;<br />
+   while(n  != 0)<br />
+   {<br />
+   squareSum  += (n % 10) * (n % 10);<br />
+   n  = n / 10; <br />
+   }<br />
+   return  squareSum;<br />
+   }
+  <p> boolean  isHappyNumber (int n)<br />
+   {<br />
+   int  slow, fast;<br />
+   slow  = fast = n;<br />
+   do<br />
+   {<br />
+   slow  = numSquareSum (slow);<br />
+   fast  = numSquareSum(numSquareSum(fast));<br />
+   }while(slow  != fast);<br />
+   return  (slow = = 1);<br />
+   }</p>
+ public  static void main()<br />
+   {<br />
+   Scanner  sc = new Scanner (System.in);<br />
+   Happy_Number  ob = new Happy_Number ();<br />
+   System.out.println(&ldquo;Enter  a number:- &rdquo;);<br />
+   int  num = sc.nextInt();<br />
+   if(isHappyNumber(num)<br />
+   System.out.println(&ldquo;Happy  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not  a Happy Number&rdquo;);<br />
+   }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 19</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the number is Disarium number or Not.<br />
+<em>(A number is said to be Disarium if sum of its digits, powered with their respective position, is equal to the original number.)<br />
+Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;135<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Disarium Number <br />
+<em>Explanation</em>:&nbsp;&nbsp;11 + 32 + 53 = 1 + 9 + 125 = 135<br />
+<em>Sample Input</em>&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;89<br />
+<em>Sample Output</em>&nbsp;&nbsp;:&nbsp;&nbsp;Disarium Number <br />
+<em>Explanation</em>:&nbsp;&nbsp;81 + 92  = 8 + 81 = 89</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  class Disarium_Number<br />
+    {<br />
+   public  static void main(int n)<br />
+   {<br />
+   int  pos = Integer.toString(n).length();<br />
+    int s = 0, num = n, r;<br />
+    while(n &gt; 0)<br />
+    {<br />
+     r = n % 10;<br />
+     s = s +  (int)Math.pow(r, pos);<br />
+     pos &ndash; &ndash;;<br />
+     n = n / 10;<br />
+    }<br />
+    if(num == s)<br />
+     System.out.println(&quot;Disarium  Number&quot;);<br />
+    else<br />
+     System.out.println(&quot;Not  a Disarium Number&quot;);<br />
+    }<br />
+}</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 20</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter two numbers and check whether the pair of numbers is Amicable number or Not.<br />
+<em>(Amicable numbers are two different numbers so related that the sum of  the proper divisors of each is equal to the other number).</em> <br />Few amicable pairs are: (220, 284), (1184, 1210), (2620, 2924), (5020, 5564), (6232, 6368).)</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class Amicable_Number<br />
+    {<br />
+   public  static void main()<br />
+   {<br />
+   Scanner  sc = new Scanner (System.in);<br />
+   System.out.println(&ldquo;Enter  two numbers: &rdquo;);<br />
+   int  n1 = sc.nextInt();<br />
+   int  n2 = sc.nextInt();<br />
+   int  s1 = 0, s2 = 0, i;<br />
+   for(i  = 1; i &lt;= n1; i++)<br />
+   {<br />
+   if(n1  % i = = 0)<br />
+   s1  = s1 + i;<br />
+   }<br />
+	for(i  = 1; i &lt;= n2; i++)<br />
+   {<br />
+   if(n2  % i = = 0)<br />
+   s2  = s2 + i;<br />
+   }<br />
+   if(s1  = = s1)<br />
+   System.out.println(&ldquo;Amicable  Number&rdquo;);<br />
+   else<br />
+   System.out.println(&ldquo;Not  a Amicable Number&rdquo;);<br />
+   }<br />
+    }
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 21</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program to enter a number and check whether the numbers is Keith number or Not.<br />
+<em>(An n digit number x is called Keith number if it appears in a Fibonacci sequence generated using its digits. The sequence has first n terms as digits of x and other terms are recursively evaluated as sum of previous n terms.)</em><br />
+<em>Example</em>:&nbsp;&nbsp;197 is a Keith Number<br />
+<em>Explanation</em>:&nbsp;&nbsp;197 has 3 digits, so n = 3<br />
+                              First 3 terms as 1, 9, 7 and remaining terms evaluated <br />
+                              using sum of previous 1, 9, 7, 17, 33, 57, 107, 197, ...
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Keith_Number<br />
+{<br />
+ public  static void main(int n)<br />
+ {<br />
+ int  num = n;<br />
+ int  len = Integer.toString(n).length();<br />
+int  i, j, sum = 0;<br />
+ int  arr[] = new int[n];<br />
+ for(i  = len &ndash; 1; i&gt;=0; i &ndash; &ndash;)<br />
+ {<br />
+ arr[i]  = num % 10;<br />
+ num  = num / 10;<br />
+ }<br />
+ i  = len;<br />
+ while(sum  &lt; n)<br />
+ {<br />
+ sum  = 0;<br />
+ for(j  = 1; j&lt;=len; j++)<br />
+ sum  = sum + arr[i &ndash; j];<br />
+ arr[i]  = sum;<br />
+ i++;<br />
+ }<br />
+ if(sum  = = n)<br />
+ System.out.println(&ldquo;Keith  Number&rdquo;);<br />
+ else<br />
+ System.out.println(&ldquo;Not  a Keith Number&rdquo;);<br />
+ }<br />
+  }</div>
+<div style="height:25px;"></div>
+
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 22</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+A special two-digit number is such when the sum of its digits is added to the product of its digits, the result is equal to the original two-digit number.<br />
+Example: Consider the number 59.<br />
+                 Sum of digits = 5 + 9 = 14<br />
+                 Product of digits = 5 × 9 = 45<br />
+Sum of the sum of digits and product of digits = 14 + 45 = 59<br />
+Write a program to accept a two-digit number. Add the sum of its digits to the product of its digits. if the value is equal to the number input, then display the message &quot;Special two – digit number&quot; otherwise, display the message &quot;Not a special two-digit number&quot;. 
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br />
+class special_no<br />
+{<br />
+ public  static void main()<br />
+ {<br />
+ Scanner sc = new Scanner(System.in);<br />
+ System.out.println("Enter a two-digit number: ");<br />
+ int n = sc.nextInt();<br />
+ int r,s=0,p=1,num=n;<br />
+ if(n>0 &amp;&amp; n &lt;=99)<br />
+ {<br />
+ while(n != 0)<br />
+ {<br />
+ r=n%10;<br />
+ s=s+r;<br />
+ p=p*r;<br />
+ n=n/10;<br />
+ }<br />
+ if(num == (s+p))<br />
+System.out.println("The number is special two digit number...");<br />
+else<br />
+System.out.println("The number is not a special two digit number...");<br />
+}<br />
+else<br />
+System.out.println("Invalid input!");<br />
+  }<br />}</div>
+<div style="height:25px;"></div>
+<div style="height:15px;"><b><i><font size="+1" color="#FF0000">* More Number checking programs are solved in Ten years ......</font></i></b></div><br />

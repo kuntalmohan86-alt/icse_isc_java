@@ -1,0 +1,262 @@
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 1</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Write a class with the name overload using function overloading that computes the volume of a cube, a sphere and cuboid.<br>
+<u><i>Formula: </i></u><br>
+1. Volume of a cube (vc)=s<sup>3</sup>
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>2. Volume of sphere (vs)= </strong></td>
+  <td><strong>4</strong></td>
+  <td rowspan="2"><strong>&pi;r<sup>3</sup></strong></td>
+  </tr>
+<tr>
+    <td style="text-align: center;"><span style="text-decoration: overline;"><strong>3</strong></span></td>
+  </tr>
+</table>
+3. Volume of cuboid (vcd)= lxbxh
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void volume(int s) <br>
+{<br>
+int vc=s*s*s; <br>
+System.out.println("The volume of cube:"+vc); <br>
+}<br><br>
+void volume(double r) <br>
+{<br>
+int vs=(4/3)*(22/7)*(r*r*r); <br>
+System.out.println("The volume of sphere:"+vs); <br>
+}<br><br>
+void volume(int l, int b, int h) <br>
+{<br>
+int vcd=l*b*h; <br>
+System.out.println("The volume of cuboid:"+vcd); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 2</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Design a class to overload a function num_cal() as follows:<br>
+1. void num_cal(int num, char ch) with one integer argument and one character argument. It computes the square of an integer if choice ch is 's' otherwise, computes its cube. <br>
+2. void num_cal( int a, int b, char ch) with two integer arguments and one character argument. It computes the product of integer arguments if ch is 'p' else adds the integers. <br>
+3. void num_cal(String str1, String str2) with two String arguments prints the two Strings are equal or not.
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void num_cal(int num, char ch)<br>
+{<br>
+if(ch=='s') <br>
+System.out.println((num*num)); <br>
+else<br>
+System.out.println((num*num*num)); <br>
+}<br><br>
+void num_cal( int a, int b, char ch) <br>
+{<br>
+if(ch=='p') <br>
+System.out.println((a*b)); <br>
+else<br>
+System.out.println((a+b)); <br>
+}<br><br>
+void num_cal(String str1, String str2)<br>
+{<br>
+if(str1.equals(str2)) <br>
+System.out.println("Both are equal"); <br>
+else<br>
+System.out.println("Both are not equal"); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 3</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Write a class with the name Area using function overloading that computes the area of a parallelogram, a rhombus and trapezium. <br>
+<u><i>Formula:</i></u><br>
+1. Area of a parallelogram (pg)=base x ht
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>2. Area of a rhombus (rh)= </strong></td>
+  <td><strong>1</strong></td>
+  <td rowspan="2"><strong>xd1xd2</strong></td>
+  </tr>
+<tr>
+    <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  </tr>
+</table>
+<i>(where, d1 and d2 are the diagonal)</i>
+<table style="font-family: verdana; font-size:13px;">
+<tr>
+  <td rowspan="2"><strong>3. Area of a trapezium (tr)= </strong></td>
+  <td><strong>1</strong></td>
+  <td rowspan="2"><strong>x(a+b)xh</strong></td>
+  </tr>
+<tr>
+    <td style="text-align: center;"><span style="text-decoration: overline;"><strong>2</strong></span></td>
+  </tr>
+</table>
+<i>(where, a and b are the parallel sides, h is the perpendicular distance between the parallel sides)</i>
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void area(int base, int ht) <br>
+{<br>
+pg=base*ht; <br>
+System.out.println("The area of parallelogram:"+pg); <br>
+}<br><br>
+void area(double d1, double d2) <br>
+{<br>
+rh=1/2*d1*d2; <br>
+System.out.println("Area of Rhombus:"+rh); <br>
+}<br><br>
+void area(double a, double b, double h) <br>
+{<br>
+tr=1/2*(a+b)*h; <br>
+System.out.println("Area of Trapezium:"+tr); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 4</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Write a class with the name Perimeter using function overloading that computes the perimeter of a square, a rectangle and a circle. <br>
+<u><i>Formula:</i></u><br>
+1.	Perimeter of a square = 4s<br>
+2.	Perimeter of a rectangle = 2(l + b)<br>
+3.	Perimeter of a circle = 2&pi;r
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void perimeter(int s) <br>
+{<br>
+sq=4*s; <br>
+System.out.println("Perimeter of a square:"+sq); <br>
+}<br><br>
+void perimeter(int l, int b) <br>
+{<br>
+rec=2*(l+b); <br>
+System.out.println("Perimeter of a rectangle:"+rec); <br>
+}<br><br>
+void perimeter(double r) <br>
+{<br>
+cir=2*(22/7)*r; <br>
+System.out.println("Perimeter of a circle:"+cir); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 5</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Design a class overloading and a function display() as follows:<br>
+1.	void display(String str, int p) with one String argument and one integer argument. It displays all the uppercase character if 'p' is 1 (one) otherwise, it displays all the lowercase characters. <br>
+2.	void display(String str, char chr) with one String argument and one character argument. It displays all the vowels if chr is 'v' otherwise, it displays all the alphabets.
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void display(String str, int p) <br>
+{<br>
+char ch; <br>
+if(p==1) <br>
+{<br>
+for(int i=0;i&lt;str.length();i++)<br>
+{<br>
+ch=str.charAt(i); <br>
+if(ch>=65 && ch<=90) <br>
+System.out.print(ch); <br>
+}<br>
+}<br>
+else<br>
+{<br>
+for(int i=0;i&lt;str.length();i++)<br>
+{<br>
+ch=str.charAt(i); <br>
+if(ch>=97 && ch<=122) <br>
+System.out.print(ch); <br>
+}<br>
+}<br>
+}<br><br>
+void display(String str, char chr) <br>
+{<br>
+str=str.toLowerCase();<br>
+char ch; <br>
+if(chr=='v') <br>
+{<br>
+for(int i=0;i&lt;str.length();i++)<br>
+{<br>
+ch=str.charAt(i); <br>
+if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') <br>
+System.out.print(ch); <br>
+}<br>
+}<br>
+else<br>
+System.out.println(str); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 6</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>
+Design a class to overload a function manip()as follows:<br>
+1.	void manip(String str, int p) with one String argument and one integer argument. It displays the characters of even positions of String, if p is an even number otherwise, it displays the characters of odd positions. <br>
+2.	void manip(int a, char ch) with one integer argument and one character argument. It computes the square root of the integer arguments if ch is 's', else it computes the cube root of the integers.
+</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class overload<br>
+{<br><br>
+void manip(String str, int p) <br>
+{<br>
+if(p%2==0) <br>
+{<br>
+for(int i=2;i<=str.length();i+=2) <br>
+System.out.print(str.charAt(i-1)); <br>
+}<br>
+else<br>
+{<br>
+for(int i=1;i&lt;str.length();i+=2) <br>
+System.out.print(str.charAt(i-1)); <br>
+}<br>
+}<br><br>
+void manip(int a, char ch) <br>
+{<br>
+if(ch=='s') <br>
+System.out.println(Math.sqrt(a)); <br>
+else<br>
+System.out.println(Math.cbrt(a)); <br>
+}<br><br>
+}
+</div>
+<div style="height:25px;"></div>

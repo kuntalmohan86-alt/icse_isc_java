@@ -1,0 +1,657 @@
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 1</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Write a program to enter three sides of a triangle and check whether the triangle is possible or not. If possible, then display whether it is an Equilateral, an Isosceles or a Scalene Triangle, otherwise display the message &quot;Triangle is not possible&quot;.</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br /> class Triangle<br /> {<br />&nbsp;public static void main()<br />&nbsp;{<br />&nbsp; &nbsp;int a, b, c;<br /> &nbsp; &nbsp;Scanner sc = new Scanner(System.in);<br /> &nbsp; &nbsp;System.out.println(&ldquo;Enter three sides of a triangle.&rdquo;);<br /> &nbsp; &nbsp;a = sc.nextInt();<br /> &nbsp; &nbsp;b = sc.nextInt();<br /> &nbsp; &nbsp;c = sc.nextInt();<br /> &nbsp; &nbsp;if(a+b &gt; c) &amp;&amp; (b+c &gt; a) &amp;&amp; (a+c &gt; b))<br /> &nbsp; &nbsp;{<br /> &nbsp; &nbsp;&nbsp; &nbsp;System.out.println(&ldquo;Triangle is possible.&rdquo;);<br /> &nbsp; &nbsp;&nbsp; &nbsp;if((a = = b) &amp;&amp; (b = = c) &amp;&amp; (c = = a))<br /> &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;System.out.println(&ldquo;Equilateral Triangle.&rdquo;);<br /> &nbsp; &nbsp;&nbsp; &nbsp;else if((a = = b) || (b = = c) || (c = = a))<br /> &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;System.out.println(&ldquo;Isosceles Triangle.&rdquo;);<br /> &nbsp; &nbsp;&nbsp; &nbsp;else if((a != b) &amp;&amp; (b != c) &amp;&amp; (c != a))<br /> &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;System.out.println(&ldquo;Scalene Triangle.&rdquo;);<br /> &nbsp; &nbsp;}<br /> &nbsp; &nbsp;else<br /> &nbsp; &nbsp;&nbsp; &nbsp;System.out.println(&ldquo;Triangle is not possible.&rdquo;);<br /> &nbsp; &nbsp;}<br /> }
+</div>
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 2</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>In an examination, the grades are awarded to the students in &lsquo;Science&rsquo; according to the average marks obtained in the examination.&nbsp;</strong><br>
+<table style="border:1px solid black; border-collapse:collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Marks</strong></td>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Grades</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>80% and above</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Distinction</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>60% or more but less than 80%</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>First Division</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>45% or more but less than 60%</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Second Division</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>40% or more but less than 45%</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Pass</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Less than 40%</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Promotion not granted</strong></td>
+    </tr>
+    </tbody>
+</table>
+<strong>Write a program to input name and marks in Physics, Chemistry and Biology. Calculate the average marks. Display the name, average marks and the grade obtained.</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br /> class Grade<br /> {<br />&nbsp; public static void main()<br />&nbsp; {<br />&nbsp; &nbsp; &nbsp;String n, gr;<br />&nbsp; &nbsp; &nbsp;double p, c, b, avg=0.0;<br />&nbsp; &nbsp; &nbsp;Scanner sc = new Scanner(System.in);<br />&nbsp; &nbsp; &nbsp;System.out.println(&ldquo;Enter the name.&rdquo;);<br />&nbsp; &nbsp; &nbsp;n = sc.nextLine();<br />&nbsp; &nbsp; &nbsp;System.out.println(&ldquo;Enter the marks of Physics, Chemistry and Biology.&rdquo;);<br />&nbsp; &nbsp; &nbsp;p = sc.nextDouble();<br />&nbsp; &nbsp; &nbsp;c = sc.nextDouble();<br />&nbsp; &nbsp; &nbsp;b = sc.nextDouble();<br />&nbsp; &nbsp; &nbsp;avg = (p + c + b) / 3;<br />&nbsp; &nbsp; &nbsp;if(avg &gt;= 80.0)<br />&nbsp; &nbsp; &nbsp; &nbsp; gr = &ldquo;Distinction&rdquo;;<br />&nbsp; &nbsp; &nbsp;else if(avg &gt;= 60.0)<br />&nbsp; &nbsp; &nbsp; &nbsp; gr = &ldquo;First Division&rdquo;<br />&nbsp; &nbsp; &nbsp;else if(avg &gt;= 45.0)<br />&nbsp; &nbsp; &nbsp; &nbsp; gr = &ldquo;Second Division&rdquo;<br />&nbsp; &nbsp; &nbsp;else if(avg &gt;= 40.0)<br />&nbsp; &nbsp; &nbsp; &nbsp; gr = &ldquo;Pass&rdquo;<br />&nbsp; &nbsp; else<br />&nbsp; &nbsp; &nbsp; &nbsp; gr = &ldquo;Promotion not granted&rdquo;;<br />&nbsp; &nbsp; System.out.println(&ldquo;Name:&rdquo; + n);<br />&nbsp; &nbsp; System.out.println(&ldquo;Average marks:&rdquo; + avg);<br />&nbsp; &nbsp; System.out.println(&ldquo;Grade:&rdquo; + gr);<br />&nbsp; }<br /> }
+</div>
+
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 3</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>West Bengal State Electricity Board calculates electricity bill for their consumers according to the units consumed (per month) as per the given tariff.</strong><br>
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Units consumed</strong></td>
+        <td style="text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Charges</strong></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>Up to 100 units</strong></td>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>₹1.80 / unit</strong></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>More than 100 units and up to 300 units</strong></td>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>₹2.30 / unit</strong></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>More than 300 units and up to 500 units</strong></td>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>₹2.80 / unit</strong></td>
+    </tr>
+    <tr>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>More than 500 units</strong></td>
+        <td style="border: 1px solid black; border-collapse: collapse;"><strong>₹3.50 / unit</strong></td>
+    </tr>
+    </tbody>
+</table>
+<strong>Write a program to input name of the consumer, consumer number, month and units consumed. Calculate and display the electricity bill with all the details.</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+class Eelctricity<br>
+{<br>
+&nbsp;&nbsp;public static void main()<br>
+&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;String n, mn;<br>
+&nbsp;&nbsp;int cn, u;<br>
+&nbsp;&nbsp;double p=0.0;<br>
+&nbsp;&nbsp;Scanner sc = new Scanner(System.in);<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Enter the name.&rdquo;);<br>
+&nbsp;&nbsp;n = sc.nextLine();<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Enter the month.&rdquo;);<br>
+&nbsp;&nbsp;mn = sc.next();<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Enter consumer number.&rdquo;);<br>
+&nbsp;&nbsp;cn = sc.nextInt();<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Enter the units consumed.&rdquo;);<br>
+&nbsp;&nbsp;u = sc.nextInt();<br>
+&nbsp;&nbsp;if(u &lt;= 100)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;p = u * 1.80;<br>
+&nbsp;&nbsp;else if(u &lt;= 300)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;p = u * 2.30;<br>
+&nbsp;&nbsp;else if(u &lt;= 500)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;p = u * 2.80;<br>
+&nbsp;&nbsp;else<br>
+&nbsp;&nbsp;&nbsp;&nbsp;p = u * 3.50;<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Name:&rdquo; + n);<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Consumer number:&rdquo; + cn);<br>
+&nbsp;&nbsp;System.out.println(&ldquo;Month:&rdquo; + mn);<br>
+&nbsp;&nbsp;System.out.println(&ldquo;The amount to be paid:&rdquo; + p);<br>
+&nbsp;}<br>
+}<br>
+</div>
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 4</b></font>
+</div>
+
+<div style="height:15px;"></div>
+
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>The standard form of a quadratic equation is given by: ax<sup>2</sup> + bx + c = 0, where d = b<sup>2</sup> &ndash; 4ac and is known as discriminant. The value of discriminant determines the nature of the roots of the equation.</strong><br>
+<table style="width: 404px; border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border: 1px solid black; border-collapse: collapse; width: 101px;">
+            <strong>Value</strong><br>
+        </td>
+        <td style="width: 289px; border: 1px solid black; border-collapse: collapse;">
+            <p style="text-align: center;"><strong>Nature</strong><br>
+        </td>
+    </tr>
+    <tr>
+        <td style="width: 101px; border: 1px solid black; border-collapse: collapse;">
+            <strong>if (d &gt; 0)</strong><br>
+        </td>
+        <td style="width: 289px; border: 1px solid black; border-collapse: collapse;">
+            <strong>Roots are real and unequal</strong><br>
+        </td>
+    </tr>
+    <tr>
+        <td style="width: 101px; border: 1px solid black; border-collapse: collapse;">
+            <strong>if (d = 0)</strong><br>
+        </td>
+        <td style="width: 289px; border: 1px solid black; border-collapse: collapse;">
+            <strong>Roots are real and equal</strong><br>
+        </td>
+    </tr>
+    <tr>
+        <td style="width: 101px; border: 1px solid black; border-collapse: collapse;">
+            <strong>if (d &lt; 0)</strong><br>
+        </td>
+        <td style="width: 289px; border: 1px solid black; border-collapse: collapse;">
+            <strong>Roots are amaginary and unequal</strong><br>
+        </td>
+    </tr>
+    </tbody>
+</table>
+<strong>Write a program to determine the nature of the roots of a quadratic equation by taking a, b and c as inputs.</strong>
+</div>
+
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Quadratic<br>
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public static void main(double a, double b, double c)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;double d=0.0;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d = b * b &ndash; 4 * a * c;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(d &gt; 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;Roots are real and unequal&rdquo;);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(d = 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;Roots are real and equal&rdquo;);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(d &lt; 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;Roots are imaginary and unequal&rdquo;);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}
+</div>
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 5</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Write a program to accept a number and check whether the number is divisible by 3 as well as 5. Otherwise, decide:</strong>
+<ol type="a">
+    <li><strong>Is the number divisible by 3 and not by 5?</strong></li>
+    <li><strong>Is the number divisible by 5 and not by 3?</strong></li>
+    <li><strong>Is the number neither divisible by 3 nor by 5?</strong></li>
+</ol>
+<strong>The program displays the message accordingly</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Divisible<br>
+{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public static void main(int n)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if(n % 3 = = 0 &amp;&amp; n % 5 = = 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;The number is divisible by 3 as well as 5.&rdquo;);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;else if(n % 3 = = 0 &amp;&amp; n % 5 != 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;The number is divisible by 3 but not by 5.&rdquo;):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;else if(n % 3 != 0 &amp;&amp; n % 5 = = 0)<br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;The number is divisible by 5 but not by 3.&rdquo;):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;else<br>
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(&ldquo;The number is neither divisible by 3 nor by 5.&rdquo;):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
+</div>
+
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 6</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+    <strong>A Pre-Paid taxi charges from the passengers as per the tariff given below:</strong>
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Distance</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Rate</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to 5 km</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>₹100</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>For the next 10 km</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>₹10 / km</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>For the next 10 km</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>₹8 / km</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>More than 25 km</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>₹5 / km</strong></td>
+    </tr>
+    </tbody>
+</table>
+    <strong>
+Write a program to input the distance covered and calculate the amount paid by the passenger. The program displays the printed bill with the details given below:<br />
+Taxi No                   : ____________<br />
+Distance covered    : ____________<br />
+Amount                   : ____________<br />
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Prepaid_Taxi<br />
+    {<br />
+    public  static void main(int tno, int km)<br />
+    {<br />
+    int  amt;<br />
+    if(km  &lt;= 5)<br />
+    amt  = 100;<br />
+    else  if(km &lt;= 10)<br />
+    amt  = 100 + (km – 5) * 10;<br />
+    else  if(km &lt;= 25)<br />
+    amt  = 100 + (10 * 10) + (km – 15) * 8;<br />
+    else<br />
+    amt  = 100 + (10 * 10) + (10 * 8) + (km – 25) * 8;<br />
+    System.out.println(“Taxi  No:” + tno);<br />
+    System.out.println(“Distance  Covered:” + km);<br />
+    System.out.println(“Amount:”  + amt);<br />
+    }<br />
+}</div>
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 7</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    A cloth showroom has announced festival discounts and the gifts on the purchase of items, based on the total cost as given below:</strong><br />
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Total Cost</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Discount</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Gift</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to ₹</strong><strong>2,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>5%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>Calculator</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>2,001 to <strong>₹</strong><strong>5,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>10%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>School Bag</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>5,001 to <strong>₹</strong><strong>10,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>15%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>Wall Clock</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong><strong>Above ₹10,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>20%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>Wrist Watch</strong></td>
+    </tr>
+    </tbody>
+</table>
+    <strong>
+Write a program to input the total cost. Compute and display the amount to be paid by the customer along with gift.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+class Showroom_Discount<br />
+    {<br />
+    public  static void main(double tc)<br />
+    {<br />
+    String  g= “”;<br />
+    double  dis, amt;<br />
+    if(tc  &lt;= 2000.0)<br />
+    {<br />
+    dis  = tc * 0.05;<br />
+    g  = “Calculator”;<br />
+    }<br />
+    else  if(tc &lt;= 5000.0)<br />
+    {<br />
+    dis  = tc * 0.10;<br />
+    g  = “School Bag”);<br />
+    }<br />
+    else  if(tc &lt;= 10000.0)<br />
+    {<br />
+    dis  = tc * 0.15;<br />
+    g  = “Wall Clock”);<br />
+    }<br />
+    else<br />
+    {<br />
+    dis  = tc * 0.20;<br />
+    g  = “Wrist Watch”;<br />
+    }<br />
+    amt  = tc – dis;<br />
+    System.out.println(&quot;Amount  to be paid:&quot; + amt);<br />
+    }<br />
+}</div>
+
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 8</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    An employee wants to deposit certain sum of money under ‘Term Deposit’ scheme in Syndicate Bank. The bank has provided the tariff of the scheme, which is given below:</strong><br />
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>No. of Days</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>ROI</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to 180 days</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>5.5%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>181 to 364 days</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>7.5%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Exact 365 days</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>9.0%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>More than 365 days</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>8.5%</strong></td>
+    </tr>
+    </tbody>
+</table>
+    <strong>
+Write a program to calculate the maturity amount taking the sum and number of days as inputs.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+public class FixedDeposit<br />
+    {<br />
+    public static void main(double amt, int  d)<br />
+    {<br />
+    double intr, mat;<br />
+    if(d &lt;= 180)<br />
+    intr = (amt*5.5)/100;<br />
+    else if(d &lt;= 364)<br />
+    intr = (amt*7.5)/100;<br />
+    else if(d == 365)<br />
+    intr = (amt*9.0)/100;<br />
+    else<br />
+    intr = (amt*8.5)/100;<br />
+    mat = amt + intr;<br />
+    System.out.println(&quot;Maturity  amount is = &quot;+mat);<br />
+    }<br />
+}</div>
+
+
+
+<div style="height:25px;"></div>
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 9</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    Mr. Kumar is an LIC agent. He offers discount to his policy holders on the annual premium. However, he also gets commission on the sum assured as per the given tariff.</strong><br />
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Sum Assured</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Discount</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Commission</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to ₹</strong><strong>1,00,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>5%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>2%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>1,00,001 to <strong>₹</strong><strong>2,00,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>8%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>3%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>2,00,001 to <strong>₹</strong><strong>5,00,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>10%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>15%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong><strong>More than  ₹</strong>5,00,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>15%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>7.5%</strong></td>
+    </tr>
+    </tbody>
+</table><strong>
+Write a program to input name of the policy holder, the sum assured and first annual premium. Calculate the discount of the policy holder and the commission of the agent. The program displays all the details 
+as:<br />
+Name of the policy holder            : ...........................<br />
+Sum assured                                  : ........................<br />
+Premium                                        : ........................<br />
+Discount on the first premium       : ...........................<br />
+Commission of the agent               : ........................<br />
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+ import java.util.*;<br />
+    class LIC_Agent<br />
+    {<br />
+    public  static void main()<br />
+    {<br />
+    Scanner  sc = new Scanner(System.in);<br />
+    double  sum, dis, com, prem;<br />
+    System.out.println(“Enter  name:”);<br />
+    String  n = sc.nextLine();<br />
+    System.out.println(“Enter  Sum Assured value:”);<br />
+    sum  = sc.nextDouble();<br />
+    System.out.println(“Enter  Annual Premium:”);<br />
+    prem  = sc.nextDouble();<br />
+    if(sum  &lt;= 100000.0)<br />
+    {<br />
+    dis  = prem * 0.05;<br />
+    com  = sum * 0.02;<br />
+    }<br />
+    else  if(sum &lt;= 200000.0)<br />
+    {<br />
+    dis  = prem * 0.08;<br />
+    com  = sum * 0.03;<br />
+    }<br />
+    else  if(sum &lt;= 500000.0) <br />
+    {<br />
+    dis  = prem * 0.10;<br />
+    com  = sum * 0.15;<br />
+    }<br />
+    else <br />
+    {<br />
+    dis  = prem * 0.15;<br />
+    com  = sum * 7.5;<br />
+    }<br />
+    System.out.println(“Name  of the policy holder:” + n);<br />
+    System.out.println(“Sum  assured:” + sum);<br />
+    System.out.println(“Premium:”  + prem);<br />
+    System.out.println(“Discount  on the first premium:” + dis);<br />
+    System.out.println(“Commission  of the agent:” + com);<br />
+    }<br />
+  }</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 10</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    A company announces revised Dearness Allowance (DA) and Special Allowances (SA) for their employees as per the tariff below:</strong><br />
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Basic</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Dearness Allowance (DA)</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Special Allowance (SA)</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to ₹</strong><strong>10,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>10%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>5%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>10,001 to <strong>₹</strong><strong>20,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>12%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>8%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>₹</strong><strong>20,001 to <strong>₹</strong><strong>30,000</strong></strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>15%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>10%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong><strong>₹</strong>30,000 and above</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>20%</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>12%</strong></td>
+    </tr>
+    </tbody>
+</table><strong>
+Write a program to input name and Basic Salary (BS) of an employee. Calculate and display gross salary.<br />
+Gross Salary = Basic + Dearness Allowance + Special Allowance<br />
+Print the information in the given format:<br />
+Name&nbsp;&nbsp;&nbsp;Basic&nbsp;&nbsp;&nbsp;DA&nbsp;&nbsp;&nbsp;Spl. Allowance&nbsp;&nbsp;&nbsp;Gross Salary<br />
+xxx&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xxx &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xxx&nbsp;&nbsp;&nbsp;xxx&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xxx
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+  import java.util.*;<br />
+    class SalaryCalculation<br />
+    {<br />
+    public  static void main()<br />
+    {<br />
+    Scanner  sc = new Scanner(System.in);<br />
+    double  bs, da, sa, gs;<br />
+    System.out.println(“Enter  name:”);<br />
+    String  n = sc.nextLine();<br />
+    System.out.println(“Enter  Basic Salary:”);<br />
+    bs  = sc.nextDouble();<br />
+    if(bs  &lt;= 10000.0)<br />
+    {<br />
+    da  = bs * 0.10;<br />
+    sa  = bs * 0.05;<br />
+    }<br />
+    else  if(bs &lt;= 20000.0)<br />
+    {<br />
+    da  = bs * 0.12;<br />
+    sa  = bs * 0.08;<br />
+    }<br />
+    else  if(bs &lt;= 30000.0)<br />
+    {<br />
+    da  = bs * 0.15;<br />
+    sa  = bs * 0.10;<br />
+    }<br />
+    else<br />
+    {<br />
+    da  = bs * 0.20;<br />
+    sa  = bs * 0.12;<br />
+    }<br />
+    gs  = bs + da + sa;<br />
+    System.out.println(“Name  \t Basic \t DA \t Spl. Allowance \t Gross Salary”);<br />
+    System.out.println(n+  “\t” +bs+ “\t” +da+ “\t” +sa+ “\t” +gs);<br />
+    }<br />
+  }</div>
+<div style="height:25px;"></div>
+  
+  
+ <div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 11</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+    Given below is a hypothetical table showing the rage of income tax for the Indian citizen, who is up to the age of 60 years.</strong><br />
+<table style="border: 1px solid black; border-collapse: collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="width: 265px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Taxable Income (TI) in ₹</strong></td>
+        <td style="width: 128px; text-align: center; border: 1px solid black; border-collapse: collapse;"><strong>Income Tax in ₹</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>Up to ₹</strong><strong> 2,50,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;" align="center"><strong>NIL</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>More than ₹ 2,50,000 and less than or equal to ₹ 5,00,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>(TI – 1,60,000) * 10%</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong>More than ₹ 5,00,000 and less than or equal to ₹ 10,00,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>(TI – 5,00,000) * 20% + ₹ 34,000</strong></td>
+    </tr>
+    <tr>
+        <td style="width: 265px; border: 1px solid black; border-collapse: collapse;"><strong><strong>More than ₹ 10,00,000</strong></td>
+        <td style="width: 128px; border: 1px solid black; border-collapse: collapse;"><strong>(TI – 10,00,000) * 30% + ₹ 94,000</strong></td>
+    </tr>
+    </tbody>
+</table><strong>
+Write a program to input the name, age and taxable income of a person. If the age is more than 60 years then display the message "Wrong Category". If the age is less than or equal to 60 years then compute and display the income tax payable amount, as per the table given above.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">    class IncomeTax<br />
+    {<br />
+    public static void main(double TI, int age)<br />
+{<br />
+double tax=0;<br />
+if(age &lt;= 60)<br />
+{<br />
+if(TI &lt;= 250000.0)<br />
+tax = 0.0;<br />
+else if(TI &lt;= 500000.0)<br />
+tax = (TI - 160000.0) * 0.1;<br />
+else if(TI &lt;= 1000000.0)<br />
+tax = (TI - 500000.0) * 0.2 + 34000.0;<br />
+else<br />
+tax = (TI - 1000000.0) * 0.3 + 94000.0;<br />
+}<br />
+else<br />
+System.out.println(&quot;Wrong Category&quot;);<br />
+System.out.println(&quot;Payable tax amount is... &quot;+tax);<br />
+}<br />
+}</div>
+  
+  
+  
+  <div style="height:15px;"></div>

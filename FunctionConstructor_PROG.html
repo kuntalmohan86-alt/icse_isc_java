@@ -1,0 +1,564 @@
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 1</b></font>
+</div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;"><strong>Write a program to accept a number and check whether the number is Palindrome or not by using the function name reverse (int n). The function returns the reversed number to the main program that checks the Palindrome.</strong></div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+class Palindrome<br>
+{<br>
+int reverse(int n) <br>
+{<br>
+int r, s=0; <br>
+while(n>0) &nbsp; &nbsp; &nbsp; &nbsp;<b>//OR while(n!=0)</b><br>
+{<br>
+r=n%10; <br>
+s=s*10+r; <br>
+n=n/10; <br>
+}<br>
+return (s); <br>
+}<br>
+public static void main()<br>
+Scanner sc=new Scanner(System.in); <br>
+Palindrome ob=new Palindrome();<br>
+System.out.println("Enter a number:"); <br>
+int num=sc.nextInt();<br>
+int ret=ob.Palindrome(num); <br>
+if(ret == num) <br>
+System.out.println("Palindrome Number"); <br>
+else<br>
+System.out.println("Not a Palindrome number"); <br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 2</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Write a program to accept a word and pass this word to a function name void display(String st). Display all the vowels present in the word.<br>
+Sample Input: Enter a word<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Computer<br>
+Sample Output: The vowels are: o, u, e
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*; <br>
+class Vowels<br>
+{<br>
+void display(String st) <br>
+{<br>
+st=st.toLowerCase();<br />
+int l=st.length();<br>
+char ch; <br>
+for(int i=0; i&lt;l; i++)<br>
+{<br>
+ch=st.charAt(i); <br>
+if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') <br>
+System.out.println(ch+",");<br>
+}<br>
+}<br>
+public static void main()<br>
+{<br>
+Vowels ob=new Vowels();<br>
+Scanner sc=new Scanner(System.in); <br>
+System.out.println("Enter a String:"); <br>
+String s=sc.next();<br>
+ob.Vowels(s); <br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 3</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Write a function fact(int n) to find the factorial of a number n. Include a main class to find the value of S where:</strong>
+<table style="font-family: verdana; font-size:13px;" align="center">
+<tr>
+  <td rowspan="2"><strong>S=</strong></td>
+  <td><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n!</strong></td>
+  </tr>
+<tr>
+    <td style="text-align: center;"><span style="text-decoration: overline;"><strong>m!(n-m)!</strong></span></td>
+  </tr>
+</table>
+<strong>where n!= 1 x 2 x 3....x n</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+public class function_calling<br>
+{<br>
+    int fact(int n) <br>
+    {<br>
+        int f=1, i; <br>
+        for(i=1;i<=n;i++)<br>
+        f=f*i; <br>
+        return (f); <br>
+    }<br>
+    public static void main()<br>
+    {<br>
+        Scanner sc=new Scanner(System.in); <br>
+        function_calling ob = new function_calling();<br>
+        System.out.println("Enter the value of m:"); <br>
+        int m=sc.nextInt();<br>
+        System.out.println("Enter the value of n:"); <br>
+        int n2=sc.nextInt();<br>
+        int n_fact=ob.fact(n2); <br>
+        int m_fact=ob.fact(m); <br>
+        int n_minus_m_fact=ob.fact(n2-m); <br>
+        double s=(double)n_fact / (double)m_fact*(double)n_minus_m_fact; <br>
+        System.out.println(s); <br>
+    }<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 4</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>Define a class Employee_Sal described below:<br>
+<u><i>Data members/instance variables</i></u><br>
+String name: to store name of the employee<br>
+String empno: to store employee number<br>
+int basic: to store basic salary of the employee<br>
+<u><i>Member Methods</i></u><br>
+i) A parameterized constructor to initialize the data members<br>
+ii) To accept the details of an employee<br>
+iii) To compute the gross and net salary as: <br>
+&nbsp; &nbsp; &nbsp;da=30% of basic<br>
+&nbsp; &nbsp; &nbsp;hra=15% of basic<br>
+&nbsp; &nbsp; &nbsp;pf=12% of basic<br>
+&nbsp; &nbsp; &nbsp;gross=basic+da+hra<br>
+&nbsp; &nbsp; &nbsp;net=gross-pf<br>
+iv) To display the name, empno, gross salary, net salary. <br>
+Write a main method to create an object of a class and call the above member methods.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*; <br>
+call Employee_Sal<br>
+{<br>
+String name, empno; <br>
+int basic; <br>
+deoble da, hra, pf, gs, net; <br>
+Employee_Sal(String n, String en, int bs) <b>//Parameterized constructor<br></b>
+{<br>
+name=n; <br>
+empno=en; <br>
+basic=bs; <br>
+}<br>
+void compute()<br>
+{<br>
+da=basic*0.3; <br>
+hra=basic*0.15; <br>
+pf=basic*0.12; <br>
+gs=basic+da+hra; <br>
+net=gs-pf; <br>
+}<br>
+void display()<br>
+{<br>
+System.out.println("Name: "+name); <br>
+System.out.println("Employee Number: "+empno); <br>
+System.out.println("Gross Salary: Rs."+gs); <br>
+System.out.println("Net Salary: Rs."+net); <br>
+}<br>
+public static void main()<br>
+{<br>
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter Employee's Name, Employee No, Basic Salary:"); <br>
+String nm=sc.nextLine();<br>
+enm=sc.next();<br>
+basl=sc.nextInt();<br>
+Employee_Sal ob=new Employee_Sal(nm, enm, basl); <br>
+ob.compute();<br>
+ob.display();<br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 5</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>The 'Cabservice' is an organization that provides 'Online Booking' for the passengers to avail pick-up and drop facility. Define a class Cabservice having the following specification.<br>
+<i><u>Instance variable/Data members:</u></i><br>
+String taxino: to store taxi number<br>
+String name: to store name of the passenger<br>
+int d: to store the distance travelled (in km) <br>
+<i><u>Methods/Member functions:</u></i><br>
+Canservice(): constructor to initialize: <br>
+taxino="", name="", d=0<br>
+Input(): to accept taxino, name, d<br>
+Calculate(): to calculate bill for hiring taxi as per the tariff given below:
+<table style="border:1px solid black; border-collapse:collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Distance Travelled (km)</strong></td>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Rate/km</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Up to 1 km</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 25</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>More than 1 km and up to 5 km</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 30</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>More than 5 km and up to 10 km</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 35</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>More than 10 km and up to 20 km</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 40</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>More than 20 km</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 45</strong></td>
+    </tr>
+    </tbody>
+</table>
+Display(): to display the details in the following format:<br>
+Taxino &nbsp; &nbsp;Name &nbsp; &nbsp; Distance(km) &nbsp; &nbsp;Bill amount<br>
+**** &nbsp; &nbsp; &nbsp;&nbsp; **** &nbsp; &nbsp; &nbsp; **** &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ****<br>
+Write the main method to create an object of a class and call all the above member methods.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+class Cabservice<br>
+{<br>
+String taxino, name; <br>
+int d, amt; <br>
+Cabservice() &nbsp;&nbsp;&nbsp;&nbsp;<b>//Default Constructor<br></b>
+{<br>
+taxino="";<br>
+name="";<br>
+d=0; <br>
+amt=0; <br>
+}<br>
+void input()<br>
+{<br>
+Scanner sc=new Scanner(System.in); <br>
+System.out.println("Enter taxi number:"); <br>
+taxino=sc.next();<br>
+System.out.println("Enter name of the passenger:"); <br>
+name=sc.nextLine();<br>
+System.out.println("Enter distance travelled:"); <br>
+d=sc.nextInt();<br>
+}<br>
+void Calculate()<br>
+{<br>
+if(d<=1) <br>
+amt=d*25; <br>
+else if(d<=5) <br>
+amt=d*30; <br>
+else if(d<=10) <br>
+amt=d*35; <br>
+else if(d<=20) <br>
+amt=d*40;
+else<br>
+amt=d*45; <br>
+}<br>
+void Display()<br>
+{<br>
+System.out.println("Taxi no. \t name \t Distance (km) \t Bill amount"); <br>
+System.out.println(taxino+ "\t" +name+ "\t" +d +"\t"+amt); <br>
+}<br>
+public static void main()<br>
+{<br>
+Cabservice ob=new Cabservice();&nbsp;<b>//Calling default constructor<br></b>
+ob.Input();<br>
+ob.Calculate();<br>
+ob.Display();<br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 6</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Write a program by using a class in Java with following specifications:<br>
+Class name: Stringop<br>
+<u><i>Data members:</i></u> <br>
+String str<br>
+<u><i>Member functions:</i></u><br>
+Stringop(): to initialize str with NULL.<br>
+void accept(): to input a sentence. <br>
+void encode(): to replace and print each character of the string with the second next character in the ASCII table. <br>
+<i>Example:</i> A with C, B with D and so on.... <br>
+void display(): to print each word of the String in a separate line.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+public class Stringop<br>
+{<br>
+String str,str2; <br>
+Stringop()<br>
+{<br>
+str="";<br>
+str2="";<br>
+}<br>
+void accept()<br>
+{<br>
+Scanner sc=new Scanner(System.in); <br>
+System.out.println("Enter a string:"); <br>
+str=sc.nextLine();<br>
+}<br>
+void encode()<br>
+{<br>
+ str=str+" ";<br>
+char c; <br>
+int l=str.length();<br>
+for(int i=0;i&lt;l;i++)<br>
+{<br>
+c=str.charAt(i); <br>
+if(c==' ') <br>
+str2=str2+c; <br>
+else<br>
+str2=str2+(char)(c+2); <br>
+}<br>
+}<br>
+void display()<br>
+{<br>
+int pos=0; <br>
+for(int i=0;i&lt;str2.length();i++)<br>
+{<br>
+if(str2.charAt(i)==' ') <br>
+{<br>
+System.out.println(str2.substring(pos,i)); <br>
+pos=i; <br>
+}<br>
+}<br>
+}<br>
+public static void main()<br>
+{<br>
+Stringop ob=new Stringop();<br>
+ob.accept();<br>
+ob.encode();<br>
+ob.display();<br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 7</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>The basic salary of employees is undergoing a revision. Define a class called Grade_Revision with the following specifications:<br>
+<u><i>Instance variables / data members</i></u><br>
+String name: to store name of the employee<br>
+int bas: to store basic salary<br>
+int expn: to consider the length of service as an experience<br>
+double inc: to increment<br>
+double nbas: to store new basic salary (basic + increment) <br>
+<u><i>Member Methods</i></u><br>
+Grade_Revision(): constructor to initialize all data members<br>
+void accept(): to input name, basic and experience<br>
+void increment(): to calculate increment with the following specifications:
+<table style="border:1px solid black; border-collapse:collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Experience</strong></td>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Increment</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Up to 3 years</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 1,000 + 10% of basic</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>3 years or more and up to 5 years</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 3,000 + 12 % of basic</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>5 years or more and up to 10 years</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 5,000 + 15 % of basic</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>10 years or more</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 8,000 + 20 % of basic</strong></td>
+    </tr>
+    </tbody>
+</table>
+void display(): to print all the details of an employee.<br>
+Write the main method to create an object of the class and call all the member methods.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br />
+class Grade_Revision<br>
+{<br>
+String name; <br>
+int bas, expn; <br>
+double inc, nbas; <br>
+Grade_Revision()<br>
+{<br>
+name="";<br>
+bas=0; <br>
+expn=0; <br>
+inc=0.0; <br>
+nbas=0.0;<br>
+}<br>
+void accept()<br>
+{<br>
+Scanner sc=new Scanner(System.in); <br>
+System.out.println("Enter name, basic salary and experience in year..."); <br>
+name=sc.nextLine();<br>
+bas=sc.nextInt();<br>
+expn=sc.nextInt();<br>
+}<br>
+void increment()<br>
+{<br>
+if(expn<=3)<br>
+inc=1000+(bas*0.1); <br>
+else if(expn<=5) <br>
+inc=3000+(bas*0.12); <br>
+else if(expn<=10) <br>
+inc=5000+(bas*0.15); <br>
+else<br>
+inc=8000+(bas*0.2); <br>
+nbas=bas+inc;<br />
+}<br>
+void display()<br>
+{<br>
+System.out.println("Name="+name); <br>
+System.out.println("Basic Salary="+bas); <br>
+System.out.println("Experience (Years)="+expn); <br>
+System.out.println("Increment="+inc); <br>
+System.out.println("Updated Basic="+nbas); <br>
+}<br>
+public static void main()<br>
+{<br>
+Grade_Revision ob=new Grade_Revision();<br>
+ob.accept();<br>
+ob.increment();<br>
+ob.display();<br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
+<div style="padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666; text-align:center;">
+<font color="#FF0000" size="+1"><b>Program 8</b></font></div>
+<div style="height:15px;"></div>
+<div style="padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px; border-radius:5px; box-shadow:0px 0px 15px 1px #666;">
+<strong>
+Define a class Bill that calculates the telephone bill of a consumer with the following description:<br>
+<u><i>Instance variables / data members:</i></u><br>
+int bno: bill number<br>
+String name: name of consumer<br>
+int call: no. of calls consumed in a month<br>
+double amt: bill amount to be paid by the person<br>
+<u><i>Methods /member functions:</i></u><br>
+Bill(): constructor to initialize data members with default value<br>
+Bill(...): parameterized constructor to accept billno, name and no. of calls consumed.<br> 
+Calculate(): to calculate the monthly telephone bill for a consumer as per the following condition
+<table style="border:1px solid black; border-collapse:collapse;" cellpadding="3">
+    <tbody>
+    <tr>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Units consumed</strong></td>
+        <td style="text-align: center; border:1px solid black; border-collapse:collapse;"><strong>Rate</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Fist 100 calls</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 0.60/call</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Next 100 calls</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 0.80/call</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Next 100 calls</strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 1.20/call</strong></td>
+    </tr>
+    <tr>
+        <td style="border:1px solid black; border-collapse:collapse;"><strong>Above 300 calls </strong></td>
+        <td style="border:1px solid black; border-collapse:collapse;" align="center"><strong>&#8377; 1.50/call</strong></td>
+    </tr>
+    </tbody>
+</table>
+Fixed monthly rental applicable to all consumers: &#8377; 125/-<br>
+Display(): to display the details<br>
+Create an object in the main() method and invoke the above functions to perform the desired task.
+</strong>
+</div>
+<div style="height:15px;"></div>
+<div style="box-shadow:0px 0px 15px 1px #666; border-radius:5px; padding-left:10px; padding-right:10px; padding-top:5px; padding-bottom:5px;">
+import java.util.*;<br>
+public class Bill<br>
+{<br>
+int bno, call; <br>
+String name; <br>
+double amt; <br>
+Bill()<br>
+{<br>
+bno=0; <br>
+name="";<br>
+call=0; <br>
+amt=0.0; <br>
+}<br>
+Bill(int bill_no,String nm,int cl) <br>
+{<br>
+bno=bill_no; <br>
+name=nm; <br>
+call=cl; <br>
+}<br>
+void Calculate()<br>
+{<br>
+if(call<=100) <br>
+amt=125+(call*0.6); <br>
+else if(call<=200) <br>
+amt=125+(100*0.6)+((call-100)*0.8); <br>
+else if(call<=300) <br>
+amt=125+(100*0.6)+(100*0.8)+((call-200)*1.2); <br>
+else<br>
+amt=125+(100*0.6)+(100*0.8)+(100*1.2)+((call-300)*1.5); <br>
+}<br>
+void display()<br>
+{<br>
+System.out.println("Bill Number="+bno); <br>
+System.out.println("Name="+name); <br>
+System.out.println("Call="+call); <br>
+System.out.println("Payable Amount="+amt); <br>
+}<br>
+public static void main()<br>
+{<br>
+Scanner sc=new Scanner(System.in); <br>
+System.out.println("Enter Bill Number, Name and Number of Call");<br>
+int bl=sc.nextInt();<br>
+String nme=sc.next();<br>
+int cal=sc.nextInt();<br>
+Bill ob1=new Bill(); <b>//Calling default constructor<br></b>
+Bill ob2=new Bill(bl,nme,cal); <b>//Calling Parameterized constructor<br></b>
+ob2.Calculate();<br>
+ob2.display();<br>
+}<br>
+}
+</div>
+<div style="height:25px;"></div>
+
+
